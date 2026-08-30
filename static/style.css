@@ -1,0 +1,81 @@
+body {
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+    color: black;
+
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-top: 30px;
+    border-left: 5px solid royalblue;
+    padding-left: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+
+    border: 1px solid lightgray;
+    border-radius: 6px;
+
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: royalblue;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: mediumblue;
+}
+
+.recipe-item {
+    background-color: white;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.weather-item {
+    background-color: white;
+    padding: 10px 16px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.recommend {
+    background-color: lightblue;
+    padding: 20px;
+    margin-top: 25px;
+
+    border-radius: 10px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}

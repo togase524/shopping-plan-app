@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>買い物計画アプリ</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <h1>買い物計画アプリ</h1>
+
+    <form method="POST">
+        <p>何日分の献立を提案しますか？</p>
+        <input type="number" name="days">
+
+        <p>いつからの献立ですか？</p>
+        <input type="date" name="start_date">
+        <button type="submit">提案する</button>
+    </form>
+
+    {% if days %}
+    <h2>レシピ</h2>
+    <p>{{ days }}日分の献立を提案します。</p>
+    {% for recipe in result_recipes %}
+    <p>{{ loop.index }}日目：{{ recipe.name }}</p>
+    {% endfor %}
+
+    <hr>
+
+    <h2>天気予報</h2>
+
+    {% for date, rain in weather_list %}
+    <p class="weather-item">
+        {{ date }}：降水確率 {{ rain }}%
+    </p>
+    {% endfor %}
+
+    <div class="recommend">
+        {{ recommended_date }} がおすすめです！
+    </div>
+    {% endif %}
+</body>
+
+</html>
